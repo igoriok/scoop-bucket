@@ -1,0 +1,13 @@
+{
+    "version": "1.4.3",
+    "description": "GRPC UI",
+    "homepage": "https://github.com/fullstorydev/grpcui",
+    "license": "MIT",
+    "url": "https://github.com/fullstorydev/grpcui/releases/download/v1.4.3/grpcui_1.4.3_windows_x86_64.zip",
+    "hash": "6df6fcebb009e7af10081d8113c57b95e4247c457a6cb6d7abc609cd8cd43be1",
+    "bin": "grpcui.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/fullstorydev/grpcui/releases/download/v$version/grpcui_$version_windows_x86_64.zip"
+    }
+}
